@@ -1,4 +1,4 @@
-**Modelos de dominio**
+
 
 **Operaciones principales del sistema.**
 1. Buscar un producto.
