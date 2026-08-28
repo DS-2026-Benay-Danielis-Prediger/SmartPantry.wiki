@@ -1,0 +1,1 @@
+Arquitectura adoptada: monolito en capas basado en ABP Application (Layered).
