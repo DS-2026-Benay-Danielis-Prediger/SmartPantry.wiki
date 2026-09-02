@@ -14,7 +14,10 @@ Version editable: https://www.plantuml.com/plantuml/uml/dLLHJjj04FttAKRveQ06qLyB
 
 
 **Invariantes:**
-* una cantidad no puede ser negativa
-* sólo el propietario puede modificar su despensa
-* un ítem activo no se duplica dentro
+* Una cantidad no puede ser negativa
+* Sólo el propietario puede modificar su despensa
+* Un ítem activo no se duplica dentro
 de la misma despensa.
+*El código de barras de un producto no puede estar repetido en el sistema.
+
+*La fecha de vencimiento de un ítem no puede ser anterior a su fecha de registro.
