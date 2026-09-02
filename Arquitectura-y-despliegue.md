@@ -19,3 +19,8 @@ Diseño monolítico centralizado: No se emplean microservicios ni módulos que s
 Ventaja principal: La estructura monolítica reduce significativamente la complejidad operativa, facilitando el desarrollo local, las pruebas entre capas y el proceso de despliegue continuo durante la cursada.
 
 Riesgo principal: Existe el riesgo de generar acoplamiento interno indeseado si los desarrolladores no respetan estrictamente los límites y las dependencias entre las capas (por ejemplo, salteando la capa de aplicación o mezclando reglas de negocio dentro de la infraestructura).
+
+
+**Diagrama de componentes:**
+<img width="430" height="725" alt="image" src="https://github.com/user-attachments/assets/aff0290d-70c7-403e-9c8c-2f4fe57f8f74" />
+
