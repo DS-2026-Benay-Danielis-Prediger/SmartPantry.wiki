@@ -18,6 +18,5 @@ Version editable: https://www.plantuml.com/plantuml/uml/dLLHJjj04FttAKRveQ06qLyB
 * Sólo el propietario puede modificar su despensa
 * Un ítem activo no se duplica dentro
 de la misma despensa.
-*El código de barras de un producto no puede estar repetido en el sistema.
-
-*La fecha de vencimiento de un ítem no puede ser anterior a su fecha de registro.
+* El código de barras de un producto no puede estar repetido en el sistema.
+* La fecha de vencimiento de un ítem no puede ser anterior a su fecha de registro.
