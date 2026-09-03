@@ -6,13 +6,13 @@ Características principales
 
 * Separación lógica de responsabilidades: Aunque el backend se despliega como un solo bloque, el código está estructurado en cuatro capas con responsabilidades claramente delimitadas:
 
-  * Presentación (HttpApi / Host y Angular): La interfaz de usuario desarrollada en Angular consume la API. En el backend, la capa HttpApi/Host expone los endpoints RESTful e interfaces de controladores.
+  * Presentación : La interfaz de usuario desarrollada en Angular consume la API. En el backend, la capa HttpApi/Host expone los endpoints RESTful e interfaces de controladores.
 
-  * Aplicación (Application): Funciona como orquestadora de los casos de uso. Recibe las peticiones, valida los permisos, coordina los servicios y transforma las entidades en DTOs para la respuesta.
+  * Aplicación : Funciona como orquestadora de los casos de uso. Recibe las peticiones, valida los permisos, coordina los servicios y transforma las entidades en DTOs para la respuesta.
 
-  * Dominio (Domain): Es el corazón del sistema. Contiene las entidades principales, los agregados, las interfaces de repositorios y todas las reglas de negocio e invariantes del dominio sin dependencias externas.
+  * Dominio : Es el corazón del sistema. Contiene las entidades principales, los agregados, las interfaces de repositorios y todas las reglas de negocio e invariantes del dominio sin dependencias externas.
 
-  * Infraestructura (EntityFrameworkCore): Implementa la persistencia de datos mediante Entity Framework Core, resolviendo las consultas a la base de datos relacional y concretando las interfaces definidas en el dominio.
+  * Infraestructura: Implementa la persistencia de datos mediante Entity Framework Core, resolviendo las consultas a la base de datos relacional y concretando las interfaces definidas en el dominio.
 
 * Diseño monolítico centralizado: No se emplean microservicios ni módulos que se desplieguen o escalen de forma independiente. Todo el backend corre dentro del mismo proceso.
 
